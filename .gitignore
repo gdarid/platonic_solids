@@ -1,0 +1,12 @@
+__pycache__
+
+# IDE
+.idea
+
+
+# Environments
+.env
+.venv
+
+# Other
+/_tmp

@@ -1,0 +1,146 @@
+/* Polices */
+
+/* CSS variables */
+:root {
+    --font-title: sans-serif;
+    --font-body: sans-serif;
+    --primary-gradient: linear-gradient(135deg, #0C5715 0%, #7EEA8C 100%);
+    --bg-gradient: linear-gradient(135deg, #0F1123 0%, #090B17 100%);
+    --card-bg: #1F212F;
+    --text-primary: #FFFFFF;
+    --text-secondary: rgba(255, 255, 255, 0.8);
+}
+
+/* Container */
+.block-container {
+    padding-top: 2rem;
+    font-family: var(--font-body);
+}
+
+/* Titles */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-title);
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.2;
+}
+
+h1 {
+    color: var(--text-primary);
+}
+
+h1 span {
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+}
+
+/* Texts */
+p, div, span, label, .stMarkdown, .stText {
+    font-family: var(--font-body);
+    font-weight: 400;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Buttons */
+.stButton button {
+    font-family: var(--font-body);
+    font-weight: 500;
+    background-color: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border-radius: 24px !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 0.75rem 1.5rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton button:hover {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    transform: translateY(-1px);
+}
+
+/* Selectbox, inputs */
+.stSelectbox, .stTextInput, .stNumberInput, .stTextArea {
+    font-family: var(--font-body);
+}
+
+
+/* Tables */
+.stDataFrame, .stMetric {
+    font-family: var(--font-body) !important;
+}
+
+.stDataFrame table, .stDataFrame th, .stDataFrame td {
+    font-family: var(--font-body) !important;
+}
+
+.stDataFrame tbody tr td {
+    font-family: var(--font-body) !important;
+    font-weight: 400;
+}
+
+.stDataFrame thead tr th {
+    font-family: var(--font-body) !important;
+    font-weight: 500;
+}
+
+/* Alerts */
+.stAlert, .stWarning, .stInfo, .stSuccess, .stError {
+    font-family: var(--font-body);
+}
+
+.stAlert {
+    background-color: var(--card-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    color: var(--text-primary) !important;
+}
+
+/* App */
+.stApp {
+    font-family: var(--font-body);
+    background: var(--bg-gradient) !important;
+    color: var(--text-primary);
+}
+
+/* Cards and containers */
+.stExpander, .stContainer {
+    background-color: var(--card-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 16px !important;
+    padding: 1rem !important;
+}
+
+/* Input and selectbox */
+.stSelectbox > div > div, .stTextInput > div > div > input {
+    background-color: var(--card-bg) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+}
+
+/* Metric */
+.stMetric {
+    background-color: var(--card-bg) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    padding: 1rem !important;
+}

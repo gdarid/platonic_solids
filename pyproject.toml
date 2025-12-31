@@ -1,0 +1,16 @@
+[project]
+name = "platonic-solids"
+version = "0.1.0"
+description = "Platonic solids"
+requires-python = ">=3.13"
+dependencies = [
+    "plotly>=6.5.0",
+    "streamlit>=1.52.2",
+]
+
+[dependency-groups]
+dev = [
+    "pandas-stubs>=2.3.3.251219",
+    "pytest>=9.0.2",
+    "ruff>=0.14.10",
+]
